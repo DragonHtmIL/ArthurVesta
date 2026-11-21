@@ -45,6 +45,9 @@ function loadTexts() {
       }else
       if(a002_set[i].classList.contains("he")) {
         a002_set[i].textContent = "Open in Hebrew";
+      }else
+      if(a002_set[i].classList.contains("game-SMCCrows")) {
+        a002_set[i].textContent = "Open SMC Corws";
       }else{
         a002_set[i].textContent = "Open";
       }

@@ -5,6 +5,7 @@ const infoFiles = [
   "index_data/info/AV_OpenFletching/info.json",
   "index_data/info/av.mnts.eventscreator/info.json",
   "index_data/info/com.av.supercards/info.json",
+  "index_data/info/desktop-mouse-gestures.wh/info.json",
   "index_data/info/eyephone-k-on-screen-animation-example/info.json",
   "index_data/info/eyephone-s24-ultra-arthur-dark-light-editions/info.json",
   "index_data/info/eyephone-s24-ultra-titanium-black/info.json",
@@ -15,8 +16,8 @@ const infoFiles = [
   "index_data/info/mnts.rbcb.org/info.json",
   "index_data/info/mnts.rndm.org/info.json",
   "index_data/info/mnts.smc.org/info.json",
-  "index_data/info/mnts.sp.org/info.json",
-  "index_data/info/desktop-mouse-gestures.wh/info.json"
+  "index_data/info/mnts.smcquiz.org/info.json",
+  "index_data/info/mnts.sp.org/info.json"
 ];
 const sectionDefinitions = [
   {
