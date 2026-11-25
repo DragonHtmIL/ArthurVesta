@@ -20,6 +20,8 @@
   "image_alt": "Snake Mecha Collector",
   "link": "https://dragonhtmil.github.io/mnts.smc.org/",
   "linker_class": "open-btn",
+  "link1": "https://dragonhtmil.github.io/mnts.smc.smart/",
+  "linker_class1": "open-btn wear-os",
   "dir_rtl": [
     "name_he",
     "description_he",

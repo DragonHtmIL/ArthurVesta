@@ -48,6 +48,9 @@ function loadTexts() {
       }else
       if(a002_set[i].classList.contains("game-SMCCrows")) {
         a002_set[i].textContent = "Open SMC Corws";
+      }else
+      if(a002_set[i].classList.contains("wear-os")) {
+        a002_set[i].textContent = "Open WearOS";
       }else{
         a002_set[i].textContent = "Open";
       }
@@ -87,6 +90,9 @@ function loadTexts() {
       }else
       if(a002_set[i].classList.contains("he")) {
         a002_set[i].textContent = "Открыть на Иврите";
+      }else
+      if(a002_set[i].classList.contains("wear-os")) {
+        a002_set[i].textContent = "Открыть WearOS";
       }else{
         a002_set[i].textContent = "Открыть";
       }
@@ -129,6 +135,9 @@ function loadTexts() {
       }else
       if(a002_set[i].classList.contains("he")) {
         a002_set[i].textContent = "לפתוח בעברית";
+      }else
+      if(a002_set[i].classList.contains("wear-os")) {
+        a002_set[i].textContent = "לפתוח WearOS";
       }else{
         a002_set[i].textContent = "לפתוח";
       }
