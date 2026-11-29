@@ -3,7 +3,7 @@ window.addEventListener('load', function() {
   loadTexts();
   loadCards().then(loadTexts);
   loadIcon();
-  webSites();
+  openTab('webs', 'websContiner');
   if(localStorage.getItem("lang") === "en") {
     document.getElementById("langSelection").value = "en";
   }else

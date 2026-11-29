@@ -1,0 +1,35 @@
+{
+  "name_en": "SMC Quiz Guide",
+  "name_ru": "Руководство по викторина SMC",
+  "name_he": "מדריך חידון SMC",
+  "description_en": "An guider for Super Mecha Champions daily quiz.",
+  "description_ru": "Руководство по прохождению ежедневной викторины по игре Super Mecha Champions.",
+  "description_he": "מדריך לחידון היומי של Super Mecha Champions.",
+  "requreds_en": [
+    null
+  ],
+  "requreds_ru": [
+    null
+  ],
+  "requreds_he": [
+    null
+  ],
+  "icon_type": "locally",
+  "image_class": "card-icon",
+  "image_alt": "Super Memory Cards",
+  "link": "https://dragonhtmil.github.io/mnts.smcquiz.org/",
+  "link1": "https://irfanfahmi.com/smc/",
+  "linker_class": "open-btn",
+  "linker_class1": "open-btn game-SMCCrows",
+  "dir_rtl": [
+    "name_he",
+    "description_he",
+    "requreds_he"
+  ],
+  "align_right": [
+    "description_he",
+    "requreds_he"
+  ],
+  "card_categore": "websContiner",
+  "card_section": null
+}

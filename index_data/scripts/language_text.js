@@ -16,6 +16,7 @@ function loadTexts() {
   const a001_set = document.getElementsByClassName("mcLang");
   const a002_set = document.querySelectorAll(".open-btn");
   const a003_set = document.getElementsByClassName("whLang");
+  const a004_set = document.getElementsByClassName("wdAppsLang");
   const a007_set = document.getElementsByClassName("aiAppsLang");
   if(localStorage.getItem("lang") === "en") {
     if(a001) a001.innerHTML = "Settings";
@@ -58,6 +59,9 @@ function loadTexts() {
     for (let i = 0; i < a003_set.length; i++) {
       a003_set[i].textContent = "Windhawk";
     };
+    for (let i = 0; i < a004_set.length; i++) {
+      a004_set[i].textContent = "Apps For Windows";
+    };
     for (let i = 0; i < a007_set.length; i++) {
       a007_set[i].textContent = "Apps For Android";
     };
@@ -99,6 +103,9 @@ function loadTexts() {
     };
     for (let i = 0; i < a003_set.length; i++) {
       a003_set[i].textContent = "Windhawk";
+    };
+    for (let i = 0; i < a004_set.length; i++) {
+      a004_set[i].textContent = "Приложения для Windows";
     };
     for (let i = 0; i < a007_set.length; i++) {
       a007_set[i].textContent = "Приложения для Android";
@@ -144,6 +151,10 @@ function loadTexts() {
     };
     for (let i = 0; i < a003_set.length; i++) {
       a003_set[i].textContent = "Windhawk";
+    };
+    for (let i = 0; i < a004_set.length; i++) {
+      a004_set[i].textContent = "אפליקציות ל-Windows";
+      a004_set[i].style.direction = "rtl";
     };
     for (let i = 0; i < a007_set.length; i++) {
       a007_set[i].textContent = "אפליקציות לאנדרואיד";

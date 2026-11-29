@@ -1,0 +1,33 @@
+{
+  "name_en": "Yandex Profiles Launcher",
+  "name_ru": "Пусковая Программа Профили Yandex",
+  "name_he": "מפעיל פרופילי Yandex",
+  "description_en": "If have more profiles in Yandex, may this tool helpful.",
+  "description_ru": "Если у вас несколько профилей в Яндексе, этот инструмент может вам пригодиться.",
+  "description_he": "האפליקציה הזו משתמשת אם יש לך עוד פרופילים ב-Yandex, כלי זה עשוי להיות שימושי.",
+  "requreds_en": [
+    "Drag the profile shortcut of Yandex or add from settings manually."
+  ],
+  "requreds_ru": [
+    "Перетащите ярлык профиля Яндекса или добавьте его вручную из настроек."
+  ],
+  "requreds_he": [
+    "גרור את קיצור הדרך לפרופיל של Yandex או הוסף אותו מההגדרות באופן ידני."
+  ],
+  "icon_type": "locally",
+  "image_class": "card-icon",
+  "image_alt": "Events Creator",
+  "link": "https://github.com/DragonHtmIL/ArthurVesta/releases/tag/yproflaunch",
+  "linker_class": "open-btn",
+  "dir_rtl": [
+    "name_he",
+    "description_he",
+    "requreds_he"
+  ],
+  "align_right": [
+    "description_he",
+    "requreds_he"
+  ],
+  "card_categore": "wdAppsContiner",
+  "card_section": null
+}
