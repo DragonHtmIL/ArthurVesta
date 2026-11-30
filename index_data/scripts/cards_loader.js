@@ -18,7 +18,7 @@ const infoFiles = [
   "index_data/info/webs/mnts.smcquiz.org/info.json",
   "index_data/info/webs/mnts.sp.org/info.json",
   "index_data/info/wh mods/desktop-mouse-gestures.wh/info.json",
-  "index_data/info/windows/yandex-profiles-launcher/info.json"
+  "index_data/info/windows/anlauncher/info.json"
 ];
 const iconsFiles = [
   null,
@@ -39,7 +39,7 @@ const iconsFiles = [
   "index_data/info/webs/mnts.smcquiz.org/icon.png",
   "index_data/info/webs/mnts.sp.org/icon.png",
   null,
-  "index_data/info/windows/yandex-profiles-launcher/icon.png"
+  null
 ];
 const sectionDefinitions = [
   {

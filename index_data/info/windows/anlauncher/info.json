@@ -1,0 +1,38 @@
+{
+  "name_en": "AnLauncher",
+  "name_ru": "AnLauncher",
+  "name_he": "AnLauncher",
+  "description_en": "An launcher for shortcuts.",
+  "description_ru": "Программа для запуска ярлыков.",
+  "description_he": "משגר לקיצורי דרך.",
+  "requreds_en": [
+    "Drag the shortcut or add from settings manually.<br>",
+    "<strong>Required apps installed (at least one) for extract updates: WinRAR, 7-Zip, or 7-Zip Extra (with 7za.exe in PATH)</strong>."
+  ],
+  "requreds_ru": [
+    "Перетащите ярлык или добавьте его вручную из настроек.<br>",
+    "<strong>Необходимые установлены приложения (хотя бы одна) для извлечения обновлений: WinRAR, 7-Zip или 7-Zip Extra (с 7za.exe в PATH)</strong>."
+  ],
+  "requreds_he": [
+    "גרור את קיצור הדרך או הוסף אותו מההגדרות באופן ידני.<br>",
+    "<strong>אפליקציות הנדרשות מותקנות (לפחות אחת) לחילוץ עידכונים: WinRAR, 7-Zip או 7-Zip Extra (עם 7za.exe ב-PATH)</strong>."
+  ],
+  "icon_type": "externally",
+  "image_path_from_main": "index_data/textures/",
+  "image_name": "icon.png",
+  "image_class": "card-icon",
+  "image_alt": "Events Creator",
+  "link": "https://github.com/DragonHtmIL/ArthurVesta/releases/tag/yproflaunch",
+  "linker_class": "open-btn",
+  "dir_rtl": [
+    "name_he",
+    "description_he",
+    "requreds_he"
+  ],
+  "align_right": [
+    "description_he",
+    "requreds_he"
+  ],
+  "card_categore": "wdAppsContiner",
+  "card_section": null
+}
