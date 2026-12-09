@@ -1,0 +1,33 @@
+{
+  "name_en": "MiniBrowser",
+  "name_ru": "MiniBrowser",
+  "name_he": "MiniBrowser",
+  "description_en": "Miniature Browser for Windows runs with Python.",
+  "description_ru": "Миниатюрный браузер для Windows работает на Python.",
+  "description_he": "דפדפן קתנתן עבור Windows פועל עם Python.",
+  "requreds_en": [
+    "<strong>Required app installed for run: Python</strong>."
+  ],
+  "requreds_ru": [
+    "<strong>Для запуска требуется установленное приложение: Python</strong>."
+  ],
+  "requreds_he": [
+    "<strong>להפעלה נדרשת אפליקציה מותקנת: Python</strong>."
+  ],
+  "icon_type": "locally",
+  "image_class": "card-icon",
+  "image_alt": "Events Creator",
+  "link": "https://github.com/DragonHtmIL/ArthurVesta/releases/tag/minibrowser1.0.0",
+  "linker_class": "open-btn",
+  "dir_rtl": [
+    "name_he",
+    "description_he",
+    "requreds_he"
+  ],
+  "align_right": [
+    "description_he",
+    "requreds_he"
+  ],
+  "card_categore": "wdAppsContiner",
+  "card_section": null
+}
