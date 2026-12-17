@@ -20,6 +20,7 @@ const infoFiles = [
   "index_data/info/wh mods/desktop-mouse-gestures.wh/info.json",
   "index_data/info/wh mods/windows-navigation-bar.wh/info.json",
   "index_data/info/windows/anlauncher/info.json",
+  "index_data/info/windows/HEView/info.json",
   "index_data/info/windows/MiniBrowser/info.json"
 ];
 const iconsFiles = [
@@ -43,6 +44,7 @@ const iconsFiles = [
   null,
   null,
   null,
+  "index_data/info/windows/HEView/icon.png",
   "index_data/info/windows/MiniBrowser/icon.png"
 ];
 const sectionDefinitions = [

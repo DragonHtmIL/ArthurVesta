@@ -1,0 +1,33 @@
+{
+  "name_en": "HEView",
+  "name_ru": "HEView",
+  "name_he": "HEView",
+  "description_en": "A small Windows desktop viewer and converter for HEIC/HEIF images and HEVC videos.",
+  "description_ru": "Небольшое приложение для Windows, предназначенное для просмотра и конвертации изображений в формате HEIC/HEIF, а также видео в формате HEVC.",
+  "description_he": "תוכנה קטנה לשולחן העבודה ב-Windows, המיועדת לצפייה ולהמרה של תמונות בפורמט HEIC/HEIF וסרטונים בפורמט HEVC.",
+  "requreds_en": [
+    "<strong>Required app installed for run: Python</strong>."
+  ],
+  "requreds_ru": [
+    "<strong>Для запуска требуется установленное приложение: Python</strong>."
+  ],
+  "requreds_he": [
+    "<strong>להפעלה נדרשת אפליקציה מותקנת: Python</strong>."
+  ],
+  "icon_type": "locally",
+  "image_class": "card-icon",
+  "image_alt": "HEView",
+  "link": "https://github.com/DragonHtmIL/ArthurVesta/releases/tag/heview",
+  "linker_class": "open-btn",
+  "dir_rtl": [
+    "name_he",
+    "description_he",
+    "requreds_he"
+  ],
+  "align_right": [
+    "description_he",
+    "requreds_he"
+  ],
+  "card_categore": "wdAppsContiner",
+  "card_section": null
+}
