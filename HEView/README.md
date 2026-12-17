@@ -4,9 +4,11 @@ A small Windows desktop viewer and converter for HEIC/HEIF images and HEVC video
 
 ## Start
 
-Run `launch.bat` for the easiest setup. It checks for the optional Python packages and offers to install them if they are missing. FFmpeg is a separate Windows program; place its `ffmpeg.exe` in `Tools\FFmpeg` or `Tools\FFmpeg\bin`, or add it to PATH. The app also recognizes a typical extracted FFmpeg folder under `Tools`. You can also run `py -3 Viewer.py` / `py -3 Converter.py` directly.
+Run `launch.bat` for the easiest setup. It checks for FFmpeg and the optional Python packages (Pillow, pillow-heif, and tkinterdnd2), then offers to download/install missing components. FFmpeg is also available as a separate Windows program; place its `ffmpeg.exe` in `Tools\FFmpeg` or `Tools\FFmpeg\bin`, or add it to PATH. The app also recognizes a typical extracted FFmpeg folder under `Tools`. You can also run `py -3 Viewer.py` / `py -3 Converter.py` directly.
 
 Use the language selector in the toolbar to switch languages. The selection is saved in `Config.ini`; translations are loaded from `localizations/*.json`. Add another JSON file there to add a language. Missing translations use the English text from `ENGLISH.json`.
+
+To download FFmpeg on Windows, run `Tools\download_ffmpeg.bat` (or `Tools\download_ffmpeg.ps1`). It downloads the latest shared GPL build from FFmpeg-Builds and extracts it to `Tools\ffmpeg`. The scripts detect an existing local FFmpeg or one on `PATH`; use `-Force` to download and install again (for example, `download_ffmpeg.bat -Force`).
 
 ## Optional format support
 
