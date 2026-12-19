@@ -1,0 +1,9 @@
+﻿{
+    "actived":  "en",
+    "hint":  "Available languages and the active language.",
+    "languages":  [
+                      "en",
+                      "he",
+                      "ru"
+                  ]
+}

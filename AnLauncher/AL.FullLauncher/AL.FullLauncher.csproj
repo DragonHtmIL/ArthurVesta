@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>AnLauncher</AssemblyName>
+    <RootNamespace>AL.FullLauncher</RootNamespace>
+    <ApplicationIcon>..\Bin\images\lIcon.ico</ApplicationIcon>
+    <Version>1.0.6</Version>
+    <Company>ArthurVesta</Company>
+    <PublisherName>ArthurVesta</PublisherName>
+    <Product>AnLauncher</Product>
+    <Description>AnLauncher that give you menu of shortcut window.</Description>
+    <Copyright>Copyfree ©f ArthurVesta, OpenAI Codex and Copilot Agent.</Copyright>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\Bin\images\dark.png"><LogicalName>AL.FullLauncher.Resources/Bin/images/dark.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\images\delete_dark.png"><LogicalName>AL.FullLauncher.Resources/Bin/images/delete_dark.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\images\delete_hover.png"><LogicalName>AL.FullLauncher.Resources/Bin/images/delete_hover.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\images\delete_light.png"><LogicalName>AL.FullLauncher.Resources/Bin/images/delete_light.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\images\exit_dark.png"><LogicalName>AL.FullLauncher.Resources/Bin/images/exit_dark.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\images\exit_light.png"><LogicalName>AL.FullLauncher.Resources/Bin/images/exit_light.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\images\lIcon.ico"><LogicalName>AL.FullLauncher.Resources/Bin/images/lIcon.ico</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\images\light.png"><LogicalName>AL.FullLauncher.Resources/Bin/images/light.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\images\settings_dark.png"><LogicalName>AL.FullLauncher.Resources/Bin/images/settings_dark.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\images\settings_light.png"><LogicalName>AL.FullLauncher.Resources/Bin/images/settings_light.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\updates_system\updates_checker.ps1"><LogicalName>AL.FullLauncher.Resources/Bin/updates_system/updates_checker.ps1</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\updates_system\updates_cleaner.ps1"><LogicalName>AL.FullLauncher.Resources/Bin/updates_system/updates_cleaner.ps1</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\updates_system\updates_downloader.ps1"><LogicalName>AL.FullLauncher.Resources/Bin/updates_system/updates_downloader.ps1</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\updates_system\updates_extractor.ps1"><LogicalName>AL.FullLauncher.Resources/Bin/updates_system/updates_extractor.ps1</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\updates_system\updates_files_replacer.ps1"><LogicalName>AL.FullLauncher.Resources/Bin/updates_system/updates_files_replacer.ps1</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\updates_system\updates_messages.ps1"><LogicalName>AL.FullLauncher.Resources/Bin/updates_system/updates_messages.ps1</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\updates_system\updates_teller.ps1"><LogicalName>AL.FullLauncher.Resources/Bin/updates_system/updates_teller.ps1</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\updates_system\updates_self_updater.ps1"><LogicalName>AL.FullLauncher.Resources/Bin/updates_system/updates_self_updater.ps1</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\Launcher.ps1"><LogicalName>AL.FullLauncher.Resources/Bin/Launcher.ps1</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Bin\Create-Desktop-Shortcut.ps1"><LogicalName>AL.FullLauncher.Resources/Bin/Create-Desktop-Shortcut.ps1</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Options\settings.json"><LogicalName>AL.FullLauncher.Resources/Options/settings.json</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Options\tool_info.json"><LogicalName>AL.FullLauncher.Resources/Options/tool_info.json</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Options\languages\languages.json"><LogicalName>AL.FullLauncher.Resources/Options/languages/languages.json</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Options\languages\en.json"><LogicalName>AL.FullLauncher.Resources/Options/languages/en.json</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Options\languages\he.json"><LogicalName>AL.FullLauncher.Resources/Options/languages/he.json</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Options\languages\ru.json"><LogicalName>AL.FullLauncher.Resources/Options/languages/ru.json</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Shortcuts\categories.json"><LogicalName>AL.FullLauncher.Resources/Shortcuts/categories.json</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\Shortcuts\shortcuts.json"><LogicalName>AL.FullLauncher.Resources/Shortcuts/shortcuts.json</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="..\readme.md"><LogicalName>AL.FullLauncher.Resources/readme.md</LogicalName></EmbeddedResource>
+  </ItemGroup>
+</Project>
